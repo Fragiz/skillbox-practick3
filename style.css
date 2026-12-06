@@ -1,0 +1,284 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+}
+a{
+    color: black;
+}
+body{
+    font-family: "Rubik", sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+header{
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    background-color: #F66C54;
+    width:100%;
+    min-height: 60px;
+    box-sizing: border-box;
+    padding-inline: max(16px, calc((100% - 1220px) / 2));
+}
+footer{
+    display: flex;
+    gap: 32px;
+    align-items: center;
+    background-color: #212121;
+    width:100%;
+    min-height: 128px;
+    box-sizing: border-box;
+    padding-inline: max(16px, calc((100% - 1220px) / 2));
+    margin-top: auto;
+}
+h1{
+    align-self: center;
+    font-weight: 600;
+    font-size: 36px;
+    padding-top: 48px;
+}
+h2{
+    font-size: 28px;
+    font-weight: 600;
+}
+h3{
+    font-size: 24px;
+    font-weight: 600;
+}
+p{
+    font-size: 16px;
+    font-weight: 400;
+}
+main{
+    display: flex;
+    flex-direction: column;
+    width: calc(100% - 32px);
+    max-width: 1220px;
+    margin-inline: auto;
+    padding-bottom:100px;
+}
+ol{
+    padding-top: 20px;
+}
+li{
+    font-size: 16px;
+    font-weight: 400;
+}
+ol,
+ul {
+  padding-inline-start: 20px;
+}
+
+
+
+
+
+
+
+.a-img{
+    width: 35.96190643310547px;
+    height: 36px;
+    display: flex;
+    
+}
+.a-svg{
+    display: flex;
+    width: 72.73330688476562px;
+    height: 26.96044921875px;
+}
+.header-logo{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.a-katalog {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(18px, 3vw, 40px);
+}
+.a-katalog a{
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 15px;
+}
+.a-bag{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 8px;
+}
+.a-bag a{
+    color: white;
+    text-decoration: none;
+    font-weight: 400;
+    font-size: 14px;
+}
+.bag{
+    display: flex;
+}
+.gap-katalog{
+    display: flex;
+    gap: 8px;
+}
+.navigation{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding-top: 20px;
+    font-weight: 400;
+    font-size: 13px;
+}
+.gray-text{
+    color: gray;
+}
+.main-img{
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-top: 32px;
+}
+.main-img-48px{
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-top: 48px;
+}
+.main-text{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.div-text{
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    padding-top: 48px;
+    max-width: 840px;
+}
+.div-p16{
+    display: flex;
+    padding-top: 16px;
+}
+.div-p20{
+    display: flex;
+    padding-top: 20px;
+}
+.div-p24{
+    display: flex;
+    padding-top: 24px;
+}
+.div-p16{
+    display: flex;
+    padding-top: 16px;
+}
+.padding-16{
+    padding-top: 16px;
+}
+.padding-48{
+    padding-top: 48px;
+}
+.padding-h32{
+    padding-top: 32px;
+}
+.padding-20{
+    padding-top: 20px;
+}
+.padding-h{
+    padding-top: 40px;
+}
+.footer-span{
+    font-size: 13px;
+    font-weight: 400;
+}
+.footer-logo{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.footer-text-ru{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    color: white;
+    margin-inline-start: auto;
+    gap: 32px;
+}
+.img-footer{
+    display: flex;
+    gap: 12px;
+}
+.block-text-li{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+
+@media (max-width: 900px) {
+    header {
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 12px 16px;
+        padding-block: 12px;
+    }
+
+    .a-bag {
+        grid-column: 2;
+        grid-row: 1;
+    }
+
+    .a-katalog {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        flex-wrap: wrap;
+        gap: 8px 20px;
+    }
+}
+
+@media (max-width: 620px) {
+    h1 {
+        font-size: clamp(24px, 5vw, 30px);
+        padding-top: 20px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    main {
+        padding-bottom: 48px;
+    }
+
+    .main-img {
+        margin-top: 16px;
+    }
+
+    .div-text {
+        padding-top: 28px;
+        line-height: 1.5;
+    }
+
+    .padding-h {
+        padding-top: 28px;
+    }
+}
+
+@media (max-width: 740px) {
+    footer {
+        flex-wrap: wrap;
+        gap: 20px;
+        padding-block: 24px;
+    }
+
+    .footer-text-ru {
+        flex: 0 0 100%;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        margin-inline-start: 0;
+        gap: 12px 24px;
+    }
+}
